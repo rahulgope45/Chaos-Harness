@@ -20,7 +20,7 @@
     "@chaos/webhook-sink": "0.0.0",
     "@types/node": "24.13.6",
     "@types/supertest": "7.2.1",
-    "ioredis": "6.0.0",
+    "ioredis": "6.1.0",
     "supertest": "7.3.1",
     "tsx": "4.23.15",
     "typescript": "5.7.3",
